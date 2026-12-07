@@ -7,4 +7,4 @@
 
 ## お問い合わせ
 
-ena927974@gmail.com
+sukusuku.app.studio@gmail.com
